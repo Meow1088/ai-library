@@ -132,3 +132,5 @@ Game|https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled
 AI|https://github.com/asgeirtj/system_prompts_leaks
 AI|https://github.com/www-donghanhcungban-org/X-Templates
 AI|https://github.com/Egonex-AI/Understand-Anything
+AI|https://github.com/sirmalloc/ccstatusline
+AI|https://github.com/ccusage/ccusage
