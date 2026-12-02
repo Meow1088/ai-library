@@ -43,6 +43,12 @@ AI|https://github.com/imshaikot/browsentic
 AI|https://github.com/khanh020905/my-office
 AI|https://github.com/morluto/rea
 AI|https://github.com/Nutlope/hallmark
+AI|https://github.com/anthropics/skills
+AI|https://github.com/anthropics/claude-plugins-official
+AI|https://github.com/anthropics/sandbox-runtime
+AI|https://github.com/anthropics/claude-code-security-review
+AI|https://github.com/anthropics/defending-code-reference-harness
+Finance|https://github.com/anthropics/financial-services
 
 # ---------- Automation ----------
 Automation|https://github.com/n8n-io/n8n
