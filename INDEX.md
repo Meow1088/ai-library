@@ -2,7 +2,7 @@
 
 > Tra bảng này trước khi grep cả thư viện. Mỗi repo 1 dòng: path, dùng làm gì, keyword.
 > Khi thêm repo mới (qua `repos.txt` + `clone.ps1`/`clone.sh`), thêm 1 dòng vào đây.
-> Cập nhật: 2026-12-14 — 108 repo / 13 category (đếm `*/*/.git`), clone --depth 1.
+> Cập nhật: 2026-12-14 — 109 repo / 13 category (đếm `*/*/.git`), clone --depth 1.
 
 ## Tra theo nhu cầu
 
@@ -138,6 +138,7 @@
 | ScaleTail | `Automation\ScaleTail` | 134 stack Docker Compose self-host (immich, vaultwarden, paperless, uptime-kuma, ntfy, open-webui…), mỗi app 1 sidecar Tailscale riêng: node tailnet + HTTPS qua `TS_SERVE_CONFIG`, app `network_mode: service:tailscale`, không mở cổng LAN, Funnel tắt. Chỉ tham khảo, KHÔNG cài; lưu ý image `tailscale:latest` không ghim, `TZ` mặc định Amsterdam, MIT | tailscale, sidecar, docker compose, self-host, homelab, magicdns, serve, funnel |
 | phonebox | `Automation\phonebox` | Biến điện thoại Android cũ (7+) thành bàn điều khiển/màn phụ cho PC qua USB hoặc Wi-Fi: agent desktop .NET 10 (`agent/PhoneBox.Agent`) + app Android (`android/app`), 120 widget (CPU/GPU/RAM, hạn mức Claude/Codex, phiên Claude Code + duyệt Allow/Deny từ điện thoại, media, macro phím, Home Assistant, webhook), trình sửa layout trên web. Chỉ tham khảo, CHƯA cài, chưa soát telemetry; MIT | android, desk panel, stream deck, widget, system monitor, claude code, usb, adb, dotnet |
 | nvmapanel | `Automation\nvmapanel` | Control panel VPS nhẹ (web, DB, mail, app Node/Go, game server), có tiếng Việt. Repo CHỈ có README/CHANGELOG/SECURITY/LICENSE: `install.sh` và panel là file nhị phân trong Releases, mã đóng (EULA); chỉ phần tài liệu là MIT. Cài bằng `curl … \| sudo bash`, không chạy được trong LXC. Chỉ tham khảo, KHÔNG cài | vps, control panel, hosting, cpanel, webmin, closed-source |
+| tailremote | `Automation\tailremote` | Remote desktop qua Tailscale/LAN (LewisOrton, AGPL-3.0, v2.0.0; clone 14/12/2026 commit `238a315`): host native ~0,5 MB cho Windows 10/11 x64, macOS Apple Silicon, Linux chỉ Arch+Hyprland (không chạy trong LXC/Proxmox); máy xem chỉ cần trình duyệt vào `https://<máy>.ts.net:7443`, WebRTC P2P (TCP 7443 + UDP), HEVC/H.264 phần cứng tới 120fps, có CLI `tailremote status` + `SKILL.md`. Không thấy telemetry, chỉ kiểm bản mới ở `updates.tailremote.com/latest.json` (`windows/host/Updater.h:10`); cập nhật kiểm SHA256 + Authenticode (`windows/host/UpdaterApply.cpp:330-340`). ⚠️ Dự án mới (tạo 02/12/2026, 1 người làm); bản Windows ký tên công ty Thượng Hải khác chủ ký bản macOS; tính năng Remote Unlock cài Windows Service quyền cao. Chỉ clone, CHƯA cài (soát tĩnh 14/12/2026) | remote desktop, tailscale, webrtc, hevc, rdp, vnc, wake-on-lan, p2p |
 
 ## Python
 
