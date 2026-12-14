@@ -137,3 +137,5 @@ AI|https://github.com/Egonex-AI/Understand-Anything
 AI|https://github.com/sirmalloc/ccstatusline
 AI|https://github.com/ccusage/ccusage
 AI|https://github.com/aicodeking/leanrea
+Trading|https://github.com/RinNguyens/rinng
+Finance|https://github.com/RinNguyens/rinng-horsemoon
