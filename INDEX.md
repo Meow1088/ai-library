@@ -2,7 +2,7 @@
 
 > Tra bảng này trước khi grep cả thư viện. Mỗi repo 1 dòng: path, dùng làm gì, keyword.
 > Khi thêm repo mới (qua `repos.txt` + `clone.ps1`/`clone.sh`), thêm 1 dòng vào đây.
-> Cập nhật: 2026-12-02 — 97 repo / 13 category, clone --depth 1.
+> Cập nhật: 2026-12-14 — 106 repo / 13 category (đếm `*/*/.git`), clone --depth 1.
 
 ## Tra theo nhu cầu
 
@@ -55,6 +55,8 @@
 | Tách giao dịch thu/chi từ mail ngân hàng (regex theo ngân hàng khai trong JSON, phân loại theo từ khoá) | finitum | `src/parsers/regex.json`, `src/parsers/parser.py`, `src/parsers/base.py` |
 | Mẫu mail biến động số dư Timo (regex tăng/giảm, số dư, nội dung) + báo Telegram | Timo-Gmail-Tracker-GAS-Timo-Telegram, eWatcherBanking | `bot.js`, `app/main.py` |
 | Giải mã ngược binary bằng AI (matching decompilation khớp từng byte) + cho agent điều khiển/test game | Yu-Gi-Oh-Forbidden-Memories-Recompiled | `notes/decompilation-workflow.md`, `notes/agent-control.md`, `notes/decompilation-plan.md` |
+| Component React có hiệu ứng, chất Việt (nền, chữ chạy, tab, thẻ, đồng hồ đếm Tết…) + skill hướng dẫn agent dựng trang | senui | `components/*.tsx`, `skills/sen-design/SKILL.md` |
+| Logo ngân hàng / thương hiệu VN, nhận diện merchant trên sao kê (`POS GS25 HCM` → GS25), BIN, MCC, icon tỉnh thành | vnlogos | `data/banks.json`, `data/brands.json`, `worker/match.js`, `logos/` |
 
 ## Flutter
 
@@ -196,6 +198,8 @@
 | rexapf-ui-study | `Reference\rexapf-ui-study` | Mổ xẻ giao diện landing page tối kiểu claude.com (rexapf.com, chụp 27/10/2026): token màu/chữ, hero aurora + glow theo chuột, chữ sáng theo cuộn, scrollytelling sticky, reveal + đếm số, kỷ luật hiệu năng/reduced-motion — copy từ `demo.html`, KHÔNG phải repo git (tự làm, không có trong repos.txt) | landing page, dark theme, scrollytelling, scroll animation, hero, css, vanilla js, ui reference |
 | ziwei-doushu | `Reference\ziwei-doushu` | Engine an sao Tử Vi Đẩu Số (TypeScript/Next.js, code MIT, dữ liệu CC-BY-4.0) theo hệ 倪海厦《天纪》: lập lá số, tứ hoá, cách cục, cổ thư. Lõi ở `lib/ziwei/` (`algorithm.ts`, `lunar-solar.ts` đổi âm–dương qua `lunar-javascript`, `clock-adjust.ts` giờ mặt trời thật, `dst-cn.ts` giờ mùa hè TQ, `patterns-*.ts`). Chỉ tham khảo, KHÔNG `npm install` (kéo cả Anthropic SDK/pg/redis); bộ dữ liệu giải đoán 56 GB tải riêng, không clone theo. Hợp tham khảo cho app Lịch Âm | tử vi, ziwei, lịch âm, lunar, can chi, tứ hoá, typescript |
 | TablePro | `Reference\TablePro` | Database client native, đa engine, nguồn mở (kiểu TablePlus; **AGPL-3.0** ⇒ chỉ tham khảo, không chép code vào sản phẩm đóng). App Apple viết bằng Swift (`apple/`); lõi Rust dùng chung (`core/crates`, xem `core/ARCHITECTURE.md`); Linux GTK4 (`linux/`); Windows C#/WinUI 3 đang làm (`windows/`). Có sẵn `AGENTS.md`/`CLAUDE.md` theo từng phần. Bản clone 195 MB | database client, sql editor, postgres, mysql, nosql, rust, swift, winui, gtk |
+| senui | `Reference\senui` | 223 component React có hiệu ứng (MIT), "chất Việt": `components/` một file một component, chỉ cần React (vài cái dùng `motion`/`three`); skill `skills/sen-design/` dạy agent dựng trang. Bản Pro trả phí không có ở đây. Chỉ đọc + chép file lẻ, KHÔNG chạy `cli/` (có MCP gọi senui.app). Clone 14/12/2026, 3 MB | react, component, animation, ui, tailwind, shadcn, vietnamese, design skill |
+| vnlogos | `Reference\vnlogos` | Logo 40 ngân hàng + 391 thương hiệu VN (thương hiệu của từng hãng, xem `TRADEMARKS.md`), 525 line icon + 36 món ăn (MIT), 1.008 logo công nghệ; dữ liệu `data/*.json` (màu, cách ngân hàng in tên trên sao kê, BIN, MCC, tỉnh/phường) + bộ khớp merchant `worker/match.js`. Site chạy Cloudflare Worker + D1/R2 (`wrangler.jsonc`, `worker/`) — mẫu tham khảo cho MeowHub. `zalo/` có `postinstall` dựng ảnh nội bộ (đã đọc, không gọi mạng) — vẫn KHÔNG `npm install`. Clone 14/12/2026, 193 MB | logo, bank, ngân hàng, merchant, sao kê, mcc, bin, vietqr, icon, cloudflare worker |
 | Ghost-Downloader-3 | `Reference\Ghost-Downloader-3` | Trình tải đa luồng nguồn mở kiểu IDM (Python/PyQt, **GPL-3.0** ⇒ chỉ tham khảo). Lõi ở `app/` (`engine.py`, `services/`), plugin giao thức ở `features/` (http, bittorrent, m3u8, ed2k, ftp, yt_dlp, bili, huggingface...), extension trình duyệt GD4B ở `browser_extension/`. Có sẵn `AGENTS.md`/`CLAUDE.md`. Clone 26/11/2026, 37 MB | downloader, idm, multi-thread, torrent, m3u8, yt-dlp, browser extension, pyqt |
 
 ## API
