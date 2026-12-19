@@ -140,3 +140,4 @@ AI|https://github.com/ccusage/ccusage
 AI|https://github.com/aicodeking/leanrea
 Trading|https://github.com/RinNguyens/rinng
 Finance|https://github.com/RinNguyens/rinng-horsemoon
+AI|https://github.com/microsoft/playwright-mcp
