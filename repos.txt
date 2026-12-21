@@ -44,6 +44,7 @@ AI|https://github.com/khanh020905/my-office
 AI|https://github.com/morluto/rea
 AI|https://github.com/Nutlope/hallmark
 AI|https://github.com/heydamir/unslop
+AI|https://github.com/centminmod/my-claude-code-setup
 AI|https://github.com/anthropics/skills
 AI|https://github.com/anthropics/claude-plugins-official
 AI|https://github.com/anthropics/sandbox-runtime
