@@ -100,6 +100,8 @@ Content|https://github.com/jub0t/Concat
 
 # ---------- Audio (TTS / speech) ----------
 Audio|https://github.com/pnnbao97/VieNeu-TTS
+Audio|https://github.com/iebb/Telisten
+Audio|https://github.com/hssergey/Telegram-Music-Player
 
 # ---------- Reference (danh mục tra cứu tổng quát) ----------
 Reference|https://github.com/codecrafters-io/build-your-own-x

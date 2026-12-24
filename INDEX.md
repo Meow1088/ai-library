@@ -2,7 +2,7 @@
 
 > Tra bảng này trước khi grep cả thư viện. Mỗi repo 1 dòng: path, dùng làm gì, keyword.
 > Khi thêm repo mới (qua `repos.txt` + `clone.ps1`/`clone.sh`), thêm 1 dòng vào đây.
-> Cập nhật: 2026-12-21 — 113 repo / 13 category (đếm `*/*/.git`), clone --depth 1.
+> Cập nhật: 2026-12-23 — 115 repo / 13 category (đếm `*/*/.git`), clone --depth 1.
 
 ## Tra theo nhu cầu
 
@@ -46,6 +46,7 @@
 | PDF app đầy đủ tính năng (edit, sign, OCR, convert, merge/split, API) | Stirling-PDF | `app/`, `docs/` |
 | PDF desktop app (Electron) giao diện tiếng Việt, xử lý offline | cit-pdf | `desktop/src/`, `src/` |
 | TTS tiếng Việt + voice cloning | VieNeu-TTS | `examples/`, `src/` |
+| App nghe nhạc lấy file audio trong chat/kênh Telegram (đăng nhập tài khoản người dùng, phát nền, tải offline) | Telisten (Swift + Kotlin), Telegram-Music-Player (Flutter) | Telisten `Telisten/Telegram/TelegramService.swift`, `android/.../data/TelegramRepository.kt`; TG Music `lib/services/telegram/tdlib_client.dart`, `lib/services/telegram/tdlib_track_mapper.dart` |
 | Context DB / memory cho agent (VFS + git versioning) | OpenViking | `crates/ragfs/`, `openviking/retrieve/` |
 | Cài / trim Claude Code (giảm context) | everything-claude-code | `scripts/install-plan.js`, `manifests/` |
 | Cho agent đọc nội dung sau tường đăng nhập (Twitter/Reddit/XHS/LinkedIn) + pattern doctor/probe/skill-router | agent-reach | `agent_reach/probe.py`, `agent_reach/channels/base.py`, `agent_reach/skill/` |
@@ -196,6 +197,8 @@
 | Repo | Path | Dùng làm gì | Keyword |
 |---|---|---|---|
 | VieNeu-TTS | `Audio\VieNeu-TTS` | TTS tiếng Việt với voice cloning tức thời (vài giây audio mẫu) — chạy on-device, real-time trên CPU, output 24kHz; xem `examples/`, `src/` | tts, text-to-speech, vietnamese, voice cloning, on-device, speech synthesis |
+| Telisten | `Audio\Telisten` | App nghe nhạc native lấy audio trong chat/kênh Telegram (iebb, BSD-3-Clause bản quyền Kitta Ltd; Swift cho iOS/macOS/visionOS bằng MTProto, Kotlin/Compose cho Android bằng TDLib + Media3). Đăng nhập **tài khoản người dùng** (SĐT/QR/2FA), không phải bot; tìm nhạc theo chat, toàn cục hoặc qua bot tìm nhạc; phát nền, hàng đợi, tải offline, playlist lưu thành kênh Telegram, lời chạy theo nhạc lấy từ `lrclib.net`, Listen Together qua RTMP. **Chỉ audio, không có video.** App **có quyền ghi**: gửi tin cho bot, xoá tin `revoke`, tạo/xoá kênh playlist. Không có bản dựng sẵn (0 release) ⇒ phải tự build, cần `api_id`/`api_hash` từ my.telegram.org; bản Apple cần Mac + Xcode 26.6. Soát mã 23/12/2026, chưa build, chưa chạy. Xem `Telisten/Telegram/TelegramService.swift`, `Telisten/App/AppModel.swift`, `Telisten/Lyrics/LyricsService.swift`, `android/app/src/main/java/ad/neko/telisten/data/` | telegram, music, player, mtproto, tdlib, swift, kotlin, media3, lyrics, lrclib, background playback |
+| Telegram-Music-Player | `Audio\Telegram-Music-Player` | "TG Music" — app Flutter (Linux + Android arm64) phát nhạc trong chat/kênh Telegram qua TDLib FFI + media_kit (hssergey, **không có LICENSE** ⇒ chỉ đọc tham khảo, không chép mã; 1 commit 08/12/2026, giao diện và README tiếng Nga). Quét bằng `getChatHistory` rồi lọc phía máy (messageAudio + tài liệu đuôi mp3/flac/ogg/…); **chỉ đọc, chỉ audio, không video, không lời**. Bẫy: CSDL phiên TDLib **không mã hoá** (`database_encryption_key: ''`), `api_hash` + mật khẩu proxy lưu thô trong `state.json`; APK dựng sẵn `dist/tg-music-1.1.1-arm64.apk` (58 MB) ký bằng **khoá debug** ⇒ đừng cài bằng tài khoản Telegram chính. Soát mã 23/12/2026, chưa build, chưa chạy. Xem `lib/services/telegram/tdlib_client.dart`, `lib/services/telegram/tdlib_track_mapper.dart`, `lib/services/audio/audio_stream_server.dart`, `android/app/src/main/kotlin/**/PlaybackService.kt` | telegram, music, player, flutter, tdlib, ffi, media_kit, foreground service, android, linux |
 
 ## Reference
 
