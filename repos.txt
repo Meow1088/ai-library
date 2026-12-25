@@ -146,3 +146,4 @@ Trading|https://github.com/RinNguyens/rinng
 Finance|https://github.com/RinNguyens/rinng-horsemoon
 AI|https://github.com/microsoft/playwright-mcp
 AI|https://github.com/lymvista/DeskDive
+AI|https://github.com/msitarzewski/agency-agents
